@@ -1,0 +1,72 @@
+:root{
+/* colores principales */
+    --color-1: #0A192F;
+    --color-2: #172A45;
+    --color-3: #FF7A00;
+    --color-4: #E06b00;
+
+    /* --- COLORES DE TRÁNSITO / ALERTAS --- */
+  --color-exceso-velocidad: #E63946; /* Rojo de infracción (Para el velocímetro cuando te pasás del límite) */
+  --color-zona-segura: #2A9D8F;      /* Verde vial (Para cuando circulás respetando las normas) */
+
+  /* --- FONDOS Y SUPERFICIES (Look limpio) --- */
+  --fondo-principal: #FAFAFA;     /* Blanco grisáceo (Evita el cansancio visual del blanco puro) */
+  --fondo-tarjetas: #FFFFFF;      /* Blanco puro para que las secciones resalten sobre el fondo */
+
+  /* --- TIPOGRAFÍA Y TEXTOS --- */
+  --texto-principal: #1E293B;     /* Gris casi negro para títulos y lecturas largas (Alta legibilidad) */
+  --texto-secundario: #64748B;    /* Gris medio para subtítulos o descripciones breves */
+  --texto-blanco: #FFFFFF;        /* Para usar sobre el azul primario o el botón naranja */
+}
+.navbar{
+    display: flex;
+    background-color: var(--color-1);
+    height: 50px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    position: absolute;
+    width: 100%;
+    box-sizing: border-box;
+    a{
+        color: var(--texto-blanco);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+    }
+}
+.navbar a:hover{
+    transition: 0.3s;
+    color: var(--color-3);
+}
+#principio{
+    display: flex;
+    background-image: linear-gradient(rgba(10, 25, 47, 0.7), rgba(10, 25, 47, 0.7)), url(../imagenes/fondo-de-principio.jpg) !important;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 550px;
+    border: 1.5px solid var(--color-1);
+    #titulo-principio {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        height: 550px;
+        padding: 20px;   
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+        h2{
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+            font-size: 45px;
+            color: var(--texto-blanco);
+        }
+        p{
+            color: var(--texto-secundario);
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 1);
+            font-size: 20px;
+        }
+    }
+}
